@@ -37,7 +37,9 @@ export const COPY = {
     },
     hero: {
       liveStatus: 'Stanowiska 1–4 · Wolne terminy na jutro',
-      locationBadge: 'Gdynia · ul. Morska (Chylonia)',
+      locationBadge: 'Gdynia · ul. Morska',
+      phoneAria: 'Zadzwoń do recepcji serwisu: +48 58 000 00 00',
+      phoneDisplay: '+48 58 000 00 00',
       title: 'Precyzyjny serwis aut w Gdyni',
       subtitle:
         'Diagnostyka komputerowa OBD-II, serwis olejowy, układ hamulcowy, klimatyzacja R1234yf oraz kontrola przed zakupem. Jasna wycena przed rozpoczęciem prac i pisemna gwarancja do 24 miesięcy.',
@@ -45,9 +47,9 @@ export const COPY = {
       secondaryCta: 'Kalkulator przeglądu',
       heroImageAlt: 'Nowoczesna hala serwisowa AutoSerwis Pro w Gdyni z podnośnikami kolumnowymi',
       facts: [
-        { label: 'Godziny pracy', value: 'Pon–Pt 08:00–18:00 · Sob 09:00–14:00' },
-        { label: 'Ochrona prac', value: 'Pisemna gwarancja do 24 mies.' },
-        { label: 'Lokalizacja', value: 'Gdynia Chylonia · ul. Morska' },
+        { label: 'Godziny pracy', line1: 'Pon–Pt 08:00–18:00', line2: 'Sob 09:00–14:00' },
+        { label: 'Ochrona prac', line1: 'Pisemna gwarancja', line2: 'do 24 miesięcy' },
+        { label: 'Lokalizacja', line1: 'Gdynia Chylonia', line2: 'ul. Morska' },
       ],
     },
     standards: {
@@ -209,7 +211,9 @@ export const COPY = {
     },
     hero: {
       liveStatus: 'Посты 1–4 · Есть окна на завтра',
-      locationBadge: 'Гдыня · ул. Морска (Хилёня)',
+      locationBadge: 'Гдыня · ул. Морска',
+      phoneAria: 'Позвонить в приёмную сервиса: +48 58 000 00 00',
+      phoneDisplay: '+48 58 000 00 00',
       title: 'Точный автосервис в Гдыне',
       subtitle:
         'Компьютерная диагностика OBD-II, замена масла и фильтров, тормозная система, сервис климата R1234yf и проверка авто перед покупкой. Прозрачная смета до начала работ и гарантия до 24 месяцев.',
@@ -217,9 +221,9 @@ export const COPY = {
       secondaryCta: 'Калькулятор ТО',
       heroImageAlt: 'Современная ремонтная зона AutoSerwis Pro в Гдыне с гидравлическими подъёмниками',
       facts: [
-        { label: 'Режим работы', value: 'Пн–Пт 08:00–18:00 · Сб 09:00–14:00' },
-        { label: 'Гарантия на работы', value: 'Письменная гарантия до 24 мес.' },
-        { label: 'Адрес', value: 'Гдыня Хилёня · ул. Морска' },
+        { label: 'Режим работы', line1: 'Пн–Пт 08:00–18:00', line2: 'Сб 09:00–14:00' },
+        { label: 'Гарантия на работы', line1: 'Письменная гарантия', line2: 'до 24 месяцев' },
+        { label: 'Адрес', line1: 'Гдыня Хилёня', line2: 'ул. Морска' },
       ],
     },
     standards: {
@@ -381,7 +385,9 @@ export const COPY = {
     },
     hero: {
       liveStatus: 'Bays 1–4 · Slots open tomorrow',
-      locationBadge: 'Gdynia · ul. Morska (Chylonia)',
+      locationBadge: 'Gdynia · ul. Morska',
+      phoneAria: 'Call workshop desk: +48 58 000 00 00',
+      phoneDisplay: '+48 58 000 00 00',
       title: 'Precision Auto Service in Gdynia',
       subtitle:
         'OBD-II computer diagnostics, engine oil & filter service, brake replacement, R1234yf A/C recharge, and 120-point pre-purchase inspections. Transparent upfront pricing with up to 24-month written warranty.',
@@ -389,9 +395,9 @@ export const COPY = {
       secondaryCta: 'Service Estimator',
       heroImageAlt: 'AutoSerwis Pro Gdynia service hall equipped with hydraulic car lifts',
       facts: [
-        { label: 'Opening hours', value: 'Mon–Fri 08:00–18:00 · Sat 09:00–14:00' },
-        { label: 'Work coverage', value: 'Written warranty up to 24 mo.' },
-        { label: 'Location', value: 'Gdynia Chylonia · ul. Morska' },
+        { label: 'Opening hours', line1: 'Mon–Fri 08:00–18:00', line2: 'Sat 09:00–14:00' },
+        { label: 'Work coverage', line1: 'Written warranty', line2: 'up to 24 months' },
+        { label: 'Location', line1: 'Gdynia Chylonia', line2: 'ul. Morska' },
       ],
     },
     standards: {

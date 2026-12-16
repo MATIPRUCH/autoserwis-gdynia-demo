@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { Menu, X, Wrench } from 'lucide-react';
+import { Menu, Phone, X, Wrench } from 'lucide-react';
 import type { Language } from '../types';
 import { COPY } from '../i18n/translations';
 
@@ -105,6 +105,15 @@ export function Header({ lang, onChangeLang }: HeaderProps) {
               );
             })}
           </div>
+
+          <a
+            href="tel:+48580000000"
+            aria-label={t.hero.phoneAria}
+            className="hidden min-h-[44px] items-center gap-1.5 rounded-lg border border-[#E2E8F0] bg-white px-3 text-xs font-semibold text-[#0F172A] transition-colors duration-150 hover:border-[#DC2626] hover:text-[#DC2626] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC2626] xl:inline-flex"
+          >
+            <Phone className="h-3.5 w-3.5 text-[#DC2626]" aria-hidden="true" />
+            <span className="font-mono-tech whitespace-nowrap">{t.hero.phoneDisplay}</span>
+          </a>
 
           <a
             href="#rezerwacja"
